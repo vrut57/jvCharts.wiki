@@ -1,6 +1,6 @@
-# JV Charts Overview
+## JV Charts Overview
 ### Overview
 
-# Developer Documentation
+## Developer Documentation
 ### File Structure
 ### Functions
