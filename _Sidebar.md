@@ -2,5 +2,5 @@
 ### [[Overview|Overview]]
 
 ## Developer Documentation
-### [File Structure](www.github.com)
-### [Functions](www.github.com)
+### [[File Structure|FileStructure]]
+### [[Functions|Functions]]
