@@ -1,6 +1,6 @@
 ## JV Charts Overview
-### Overview
+### [Overview](www.github.com)
 
 ## Developer Documentation
-### File Structure
-### Functions
+### [File Structure](www.github.com)
+### [Functions](www.github.com)
