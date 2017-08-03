@@ -1,5 +1,5 @@
 ## JV Charts Overview
-### [[Overview|Overview]]
+### [[Overview|Home]]
 
 ## Developer Documentation
 ### [[File Structure|FileStructure]]
