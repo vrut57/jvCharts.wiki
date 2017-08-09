@@ -11,3 +11,6 @@ JV charts is an open-source charting library built using pure JavaScript and D3.
 ## How to create a JV Chart
 
 ## Build Process
+* npm install --save
+* make changes to src files
+* gulp build
