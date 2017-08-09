@@ -6,6 +6,7 @@ JV charts is an open-source charting library built using pure JavaScript and D3.
 * Easy plug-and-play functionality for chart creation on the front-end
 * Consistent look and feel of charts
 * Easy to add custom events to charts
+* Component based chart architecture to piece together charts
 
 ## How to create a JV Chart
 
